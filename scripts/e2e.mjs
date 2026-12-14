@@ -37,17 +37,17 @@ for (const step of [.48, .97, 0]) {
   if (step === .97) check("Sarım sonuç yazısı açıldı", Math.abs(x - 310) < 45 && await page.getByText("Bir şeritten", {exact:false}).first().evaluate(e => Number(getComputedStyle(e).opacity)>.9));
   if (step === 0) check("Yukarı kaydırınca girişe döner", Math.abs(x - startX)<3);
 }
-await page.getByRole("button", { name: "Sonraki görsel" }).click();
-check("Açılış görseli ve kategori değişti", await page.locator('#main section').first().getByRole("link", { name: /Astar kesme/ }).isVisible());
-await page.getByRole("button", { name: "Önceki görsel" }).click();
-await page.getByRole("button", { name: "Sarımı İzle" }).click();
-await page.locator("dialog canvas").waitFor({state:"visible", timeout:10000});
-check("WebGL sahnesi açıldı", (await page.locator("dialog canvas").count()) === 1);
-await page.getByRole("button", { name: "Duraklat" }).click();
-await page.getByRole("slider").press("End");
-check("Sarım sonucu", await page.getByText("İçi boş şarnel kesime hazırdır.").isVisible());
-await page.keyboard.press("Escape");
-check("Sarım oynatıcısı kapandı", !(await page.locator("dialog[open]").count()));
+check("3B sahne varken açılış fotoğrafı yok", (await hero.locator("picture").count()) === 0);
+check("Açılışta telefon bağlantısı", (await hero.locator('a[href^="tel:"]').count()) === 1);
+const first = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+await first.goto(`${base}/`, { waitUntil: "commit" });
+let photoSeen = false;
+for (let i = 0; i < 30 && !photoSeen; i++) {
+  photoSeen = await first.locator("main section").first().locator("picture").count().catch(() => 0) > 0;
+  await first.waitForTimeout(100);
+}
+check("Yükleme sırasında fotoğraf görünmüyor", !photoSeen);
+await first.close();
 
 // 2) Ana sayfa EN
 res = await page.goto(`${base}/en/`, { waitUntil: "load" });
@@ -126,7 +126,7 @@ const bar = page.locator("body > header");
 await page.locator('section[data-animated="true"] canvas').first().waitFor();
 const height = (await bar.boundingBox()).height;
 await page.mouse.move(710, 700);
-await page.locator("#makineler").scrollIntoViewIfNeeded();
+await page.locator("#makineler").evaluate(el => window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 60, behavior: "instant" }));
 await page.waitForTimeout(800);
 check("Kaydırınca sabit menü daralır", (await bar.boundingBox()).height < height);
 check("Cetvel ve bölüm adı", await bar.getByText("Makine grupları", { exact: true }).isVisible());

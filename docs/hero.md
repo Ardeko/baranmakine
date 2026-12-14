@@ -1,6 +1,6 @@
 # Ana sayfa sarım görseli
 
-Yerleşik ImageGen ile oluşturulan temsili görselin kaynağı `assets/editorial/hero-sarim.png` dosyasıdır.
+Yerleşik ImageGen ile oluşturulan temsili görselin kaynağı `assets/editorial/hero-sarim.png` dosyasıdır. Görsel yalnızca 3B sahne çalışmadığında (WebGL yok veya hareket azaltma açık) açılışta yedek olarak gösterilir.
 
 ## Üretim istemi
 

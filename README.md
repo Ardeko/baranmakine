@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Geliştirme adresi [localhost:3000](http://localhost:3000). Ürün görüntüleri, yazı tipleri ve simgeler yerel olarak sunulur. WebGL bulunmadığında veya ziyaretçi hareketi azaltmayı seçtiğinde ana sayfa sabit görselle açılır.
+Geliştirme adresi [localhost:3000](http://localhost:3000). Ürün görüntüleri, yazı tipleri ve simgeler yerel olarak sunulur. Ana sayfa açılışı 3B sarım sahnesidir. WebGL bulunmadığında veya ziyaretçi hareketi azaltmayı seçtiğinde yerine sabit sarım görseli gösterilir.
 
 ## Derleme ve doğrulama
 
@@ -45,7 +45,7 @@ npm run shots -- http://localhost:4100 shots / /urunler/ /iletisim/
 | Kişisel veriler hakkında bilgilendirme | `src/content/privacy.ts` |
 | Altın BM amblemi ve yazı düzeni | `assets/brand/monogram.svg`, `src/components/brand/Logo.tsx` |
 | Eski imzalı logonun vektör sürümleri | `scripts/build-logo.mjs`, `public/brand/logo-color.svg` |
-| 3B sarım, zaman çizgisi ve giriş | `src/components/home/` |
+| 3B sarım ve giriş | `src/components/home/` |
 | Ürün görseli ve atölye fotoğrafları | `assets/products/<id>/hero.png`, `g01.jpg` ve devamı |
 
 Makine kaydı eklerken kalıcı kimlik, her iki dilde adres, teknik bilgiler ve galeri sayısını girin. İlgili klasöre şeffaf ana görüntüyü ve numaralandırılmış fotoğrafları koyun. `npm run images`, `npm run og` ve `npm run build` komutlarını sırasıyla çalıştırın. Paylaşım görüntüleri için Playwright Chromium gerekir.

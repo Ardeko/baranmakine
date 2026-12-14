@@ -102,7 +102,11 @@ export function SiteHeader({ locale, labels, links, pathPairs, productPaths, con
   const header = useRef<HTMLElement>(null);
   const sheet = useRef<HTMLDialogElement>(null);
   const { scrollYProgress, scrollY } = useScroll();
-  const reduce = useReducedMotion();
+  // Tercih yalnızca tarayıcıda bilinir; ilk çizim sunucu çıktısıyla aynı kalmalı.
+  const prefersReduced = useReducedMotion();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const reduce = mounted && !!prefersReduced;
   const [context, setContext] = useState("");
   const [hover, setHover] = useState(false);
   const [focus, setFocus] = useState(false);
