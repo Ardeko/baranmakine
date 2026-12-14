@@ -32,7 +32,7 @@ export function rootMetadata(locale: Locale): Metadata {
       apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
     },
     manifest: "/manifest.webmanifest",
-    robots: { index: true, follow: true },
+    robots: site.preview ? { index: false, follow: false, nocache: true } : { index: true, follow: true },
   };
 }
 

@@ -26,6 +26,8 @@ export const site = {
   },
   /** İletişim formunun gönderileceği uç nokta (public/api/contact.php) */
   formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT ?? "/api/contact.php",
+  /** Önizleme derlemesi (ör. Cloudflare Pages): arama motorlarına kapalıdır. Canlı derlemede ayarlamayın. */
+  preview: process.env.NEXT_PUBLIC_SITE_PREVIEW === "1",
 } as const;
 
 export const fullAddress = `${site.address.street}, ${site.address.building}, ${site.address.district} / ${site.address.city}`;
