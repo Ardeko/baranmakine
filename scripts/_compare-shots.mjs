@@ -1,0 +1,21 @@
+// Geçici: logo/renk uyumu karşılaştırması için sabit kareler
+import { chromium } from "playwright";
+const [base, out, tag] = process.argv.slice(2);
+const b = await chromium.launch();
+const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+await p.goto(base + "/", { waitUntil: "load" });
+await p.waitForTimeout(3500);
+await p.screenshot({ path: `${out}/${tag}-1-hero.png` });
+await p.evaluate(() => window.scrollTo({ top: document.querySelector('#makineler').offsetTop + 120, behavior: "instant" }));
+await p.mouse.move(720, 40);
+await p.waitForTimeout(1600);
+await p.screenshot({ path: `${out}/${tag}-2-light.png` });
+await p.evaluate(() => window.scrollTo({ top: document.body.scrollHeight, behavior: "instant" }));
+await p.mouse.move(720, 600);
+await p.waitForTimeout(1600);
+await p.screenshot({ path: `${out}/${tag}-3-footer.png` });
+await p.goto(base + "/urunler/sarnel-sarma-makinesi-kollu/", { waitUntil: "load" });
+await p.waitForTimeout(2500);
+await p.screenshot({ path: `${out}/${tag}-4-product.png` });
+await b.close();
+console.log("ok", tag);

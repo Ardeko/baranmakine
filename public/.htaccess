@@ -1,0 +1,82 @@
+# ---------------------------------------------------------------------------
+#  Baran Makine — Apache yapılandırması (statik Next.js çıktısı için)
+# ---------------------------------------------------------------------------
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+DirectorySlash On
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+
+<IfModule mod_mime.c>
+  AddType image/avif .avif
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType application/manifest+json .webmanifest
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # SSL sertifikası kuruluysa aşağıdaki iki satırı açarak tüm trafiği HTTPS'e yönlendirin
+  # RewriteCond %{HTTPS} !=on
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # --- Eski siteden (/new/...) kalıcı yönlendirmeler: arama motoru değeri korunur ---
+  RewriteCond %{QUERY_STRING} (^|&)ID=4(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/sarnel-sarma-makinesi-kollu/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=5(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/masa-ustu-sarnel-testeresi/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=6(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/buyuk-boy-astar-kesme-makasi-motorlu/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=7(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/astar-kesme-makasi/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=8(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/kumpasli-astar-kesme-makasi/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=9(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/dort-bicakli-astar-kesme-makasi-motorlu/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=10(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/sarnel-haddeleri/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=11(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/sarnel-sarma-makinesi-motorlu/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=13(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/kaynak-kesme-makasi/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=14(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/kabinli-sarnel-testeresi/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=19(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/dort-bicakli-astar-kesme-makasi-kollu/? [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)ID=20(&|$) [NC]
+  RewriteRule ^new/urun_detay\.php$ /urunler/buyuk-boy-astar-kesme-makasi-kollu/? [R=301,L]
+  RewriteRule ^new/urun_detay\.php$ /urunler/? [R=301,L]
+
+  RewriteRule ^new/urunler\.php$ /urunler/? [R=301,L]
+  RewriteRule ^new/uretim\.php$ /hakkimizda/? [R=301,L]
+  RewriteRule ^new/(istek|iletisim)\.php$ /iletisim/? [R=301,L]
+  RewriteRule ^new/(index\.php)?$ /? [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+index\.(php|html?)[?\s] [NC]
+  RewriteRule ^index\.(php|html?)$ / [R=301,L]
+</IfModule>
+
+# --- Önbellek ---
+<IfModule mod_headers.c>
+  # Next.js'in özetli (hash'li) varlıkları: 1 yıl, değişmez
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(avif|webp|png|jpe?g|svg|ico|webmanifest)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(html|php|txt|xml)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
+  # --- Güvenlik başlıkları ---
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+</IfModule>
+
+# --- Sıkıştırma ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/javascript text/javascript application/json image/svg+xml application/manifest+json
+</IfModule>

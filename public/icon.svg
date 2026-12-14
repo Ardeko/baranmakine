@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 60" fill="none">
+  <title>Baran Makine</title>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".78" y2="1">
+      <stop stop-color="#f7dfab"/>
+      <stop offset=".54" stop-color="#e5bc76"/>
+      <stop offset="1" stop-color="#b0803e"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#metal)" fill-rule="evenodd" d="M1 15 24.5 1.4V24l-5.6 3.3 5.6 3.3v27.9L1 45V15Zm6.3 3.6v8.1l10.9-6.3v-8.1L7.3 18.6Zm0 15.4v7.3l10.9 6.3V34.2l-5.6-3.3L7.3 34Z"/>
+  <path fill="url(#metal)" d="M27.5 1.4 34 5.2l5.3 16.7 5.3-10.6L51 15v30l-6.3 3.6V24.8l-5.5 11.3L33.8 19v35.8l-6.3 3.7Z"/>
+</svg>
