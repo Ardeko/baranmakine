@@ -1,0 +1,688 @@
+{
+ "details/d1-hadde-yuvasi": {
+  "src": "/img/details/d1-hadde-yuvasi",
+  "width": 1254,
+  "height": 1254,
+  "widths": [
+   400,
+   640,
+   960,
+   1254
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBQCdASoUABQAPu1ur1IppiQiqAgBMB2JZQDOOYxEc0lGayx3580Z4oGpnJ2qW0ueAP6+fizvv6vmzy2jlfJSupNW3mY8hYrecNKs70tQmhBTkebV/fOrF7f4XJsQgfi75KREskzkTt82vjFYsvS4sOq/9Fp8+UNokT0Li2JqKJkiNyighGDM0JPub0qbGm4/ts9XQgsvuFwU+oj2wZiz9yKpovSF+BZZgCHHiQHtgBFbQvbJsI0n8AGAAAAA"
+ },
+ "details/d2-kesim-bicaklari": {
+  "src": "/img/details/d2-kesim-bicaklari",
+  "width": 1254,
+  "height": 1254,
+  "widths": [
+   400,
+   640,
+   960,
+   1254
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBACdASoUABQAPu1ur1IppiQiqAgBMB2JZwDImAyZgXf0mMnXvvdeNE1ZqcsYAP7d7cyQdyxTGiaK+4omPa0SAqpYvQnXgCZRzoqrDkLhNwMACoCpThum5t/ME87WdlGwZJFDoWtYW61wPG7gYuuE8vFBkPIL7HTf9c09pvSdnoIUuIiJDnzNd4TlyxsrqvXPthv1sNmPe8C/TE5sV03eAwOSfkq/ODbyC0rY4Ad0AAAA"
+ },
+ "details/d3-hiz-ayari": {
+  "src": "/img/details/d3-hiz-ayari",
+  "width": 1254,
+  "height": 1254,
+  "widths": [
+   400,
+   640,
+   960,
+   1254
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACQBQCdASoUABQAPu1sqlEppaOiqAqpMB2JbACdMyS3fmzAMWR1Zrf2ZX/Z5DfnqdZtkv6vGAD+pssCdbtRNE+ZToPzxjpsSQnncEzVtEMgaCa4L93PYWR+2uOxJxtR3+ZzdMJHthqRpJWiOkUZPxjcPQMvpV+YJhU+W7iha29++ZkNDfeG0C8/17vIZVoTnIO4/nPiFdAayaGXeIgeUQZYWorJnN/c2r4cbt+9ntZSNQeouNKAnB+WsE1UmOV5hGmhTvxPkR82ZriM3uAAAA=="
+ },
+ "details/d4-tabla-cetvel": {
+  "src": "/img/details/d4-tabla-cetvel",
+  "width": 1254,
+  "height": 1254,
+  "widths": [
+   400,
+   640,
+   960,
+   1254
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoUABQAPu1wsFIppiSiqAgBMB2JZwBTAAPD+PlVmxaSzPT/hkEwYjPVTgAA/vDUpUk4DED+PndfVyseV7pRsxMLlvN43b0IsfE3n4I9RN8WsFg4NmblsDxO/PBflRMKss/6waMvo6tUA4zkJfamWwjukU2WL4L3b2so3aqKURB/DPKJdd5M7chIAAAAAA=="
+ },
+ "editorial/e1-altin-sarim": {
+  "src": "/img/editorial/e1-altin-sarim",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   400,
+   640,
+   960,
+   1280,
+   1536
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoUAA0APu1iqU2ppaQiMAgBMB2JagC7ACFsFl7yKO6iETeGgAD+8qESJAfyv1Y7zdNZpJrfTJjTDH4qB8+SNWhNXw/wYv/jwHjul1FS2du+1A9oVFHGimD/qWFo90RwT2muunE+B72k/QUEnwoapfE5g/iv/kSmcsfbtBAA"
+ },
+ "editorial/e2-bilezik": {
+  "src": "/img/editorial/e2-bilezik",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   400,
+   640,
+   960,
+   1280,
+   1536
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JYwC7ACKROr6KtpWgAP7p/dI2HCICVms2qaH9wsdwbjIrfgPcAJritifJ690n5CdZvgca/bHxq8RoAAA="
+ },
+ "editorial/e3-kalip": {
+  "src": "/img/editorial/e3-kalip",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+   400,
+   640,
+   960,
+   1280,
+   1536
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwDKACFQOcBPp5EeTd6AAP7uiF/YDhoyg3dK9FRrg/6RY2umYGyDA8pQzCTmeiA6nZCAMgubWfXxmBQPAHl9Rm61LLSbsC+DkAAA"
+ },
+ "editorial/hero-sarim": {
+  "src": "/img/editorial/hero-sarim",
+  "width": 1860,
+  "height": 845,
+  "widths": [
+   400,
+   640,
+   960,
+   1280,
+   1600,
+   1860
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAwCdASoUAAkAPu1mq04ppaQiMAgBMB2JQAALVbbQ3cNmOPH8AAD+8qQqF2Yr68KSNWt9DazvmNjjPb2xXNDX7a19FaAZ/NmMpWlZA+QBZAssiaHWz0bb6wgH8zymQ6g/Y+gA"
+ },
+ "products/astar-buyuk-kollu/g01": {
+  "src": "/img/products/astar-buyuk-kollu/g01",
+  "width": 700,
+  "height": 469,
+  "widths": [
+   400,
+   640,
+   700
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JaQAD42ILwceeJqi3QAAA/vNyZXr0Pmmi5P17oMRKiBVjw4j7QXCzn7/weqf9HNtP/ithJzJF92hP0WoEL8b0OjA3HP8b4IAAAA=="
+ },
+ "products/astar-buyuk-kollu/hero": {
+  "src": "/img/products/astar-buyuk-kollu/hero",
+  "width": 1125,
+  "height": 944,
+  "widths": [
+   400,
+   640,
+   960,
+   1125
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/astar-buyuk-motorlu/g01": {
+  "src": "/img/products/astar-buyuk-motorlu/g01",
+  "width": 450,
+  "height": 630,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAQBgCdASoUABwAPu1grFAppSQisBgIATAdiWwAsSVAqQBbAAxnA4YvXwJ4sW3M0ToS8V66aMw2OgAA/vNyntq/sTeCT7CnWts8K6ZQISpA5CbQ1fO/dbVdzoTXt40AAkGiOixV5w0NG4nl61fEFCcibVaI/xYCLe96m8ERCXqWx31/bwrrP01dgiXvxcY8Sbf8333U/aY0djQydPGpxe25O2oO5aoxXR6Hr1x0rCcMRjGhwIjEOt3btSmJReYVFO7IZ470xaD/5yl7UJEe/SBDtrcAlRtHtUJ1vVAk0z1/5N80tNh2XTFTmvrllqKYSaGwxoAA"
+ },
+ "products/astar-buyuk-motorlu/g02": {
+  "src": "/img/products/astar-buyuk-motorlu/g02",
+  "width": 450,
+  "height": 238,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoUAAoAPu1kqU4ppaOiMAgBMB2JbACw7CIcqnxuZysw0nNT3QAA/vN0yfy6SI3iREmbnn4RGk05ZArJ4r/vWZvPIgb8cosp/hzplkfCvVUi5nXF/tewKujTX301w9/e09Zfbkdf4Ha/RgM59YWq56nAxB/J9LGt5uNierIUFWvvE8tmrUiK3t3CwAA="
+ },
+ "products/astar-buyuk-motorlu/hero": {
+  "src": "/img/products/astar-buyuk-motorlu/hero",
+  "width": 1063,
+  "height": 1574,
+  "widths": [
+   400,
+   640,
+   960,
+   1063
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/astar-dort-bicakli-kollu/g01": {
+  "src": "/img/products/astar-dort-bicakli-kollu/g01",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JZwAD5AovNTf/rauJNxTw5wAA/tee5MfIx2PSIAIf2OBBFYb1VeFRDTnncvFFs0/wr6DR8DPvWBtRJJXZYrJE9pezv/itximEBxAnNDc18ZFA8CrdP8iIg/0g19diJ8UAAA=="
+ },
+ "products/astar-dort-bicakli-kollu/g02": {
+  "src": "/img/products/astar-dort-bicakli-kollu/g02",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwAD5VoAuyxtCv+K3WAA/vN/EWtGg6crxo5yrtH/EBroKX6k5QwGsDZQY/cfYoS0rSmgM53AVmFXDelPFjPjEYUfCl+EFG/tjnaJWnQu5Vf8awH20ZYF3ukPYbzyzWzpqGwLEwizvQAA"
+ },
+ "products/astar-dort-bicakli-kollu/g03": {
+  "src": "/img/products/astar-dort-bicakli-kollu/g03",
+  "width": 533,
+  "height": 800,
+  "widths": [
+   400,
+   533
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADQBACdASoUAB4APu1kqU2ppaOiMAgBMB2JZQDN/YwI3nBmFsj+1fm1gOG4xGrJAAD+83Iz4JIAUjaXLjZslcXjtpraBEKGts5AXug67jD31ilT0kZ3zIl8QPaq1hiNPSJF3RGjBWU9hhU+j5kdHz6OPxQ1fWFY9E+/hybj5+OVQYKfyn4+w3o/Ix8bWCYHnPUTq6rZ8pDhxQ4VDFnaNX/itQS/Sl2XnnpQ/b2+FROAAA=="
+ },
+ "products/astar-dort-bicakli-kollu/g04": {
+  "src": "/img/products/astar-dort-bicakli-kollu/g04",
+  "width": 900,
+  "height": 600,
+  "widths": [
+   400,
+   640,
+   900
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZwAD4wIGtBiGzkm+zgRgAP7zfjuDjqOp+I+PwNS+TyZyfu1LrZBxMsiAy4ZzF9clDdgo0jtXwxOuvJNGS8EERqmN/bF7IBhVBoRTigAAAA=="
+ },
+ "products/astar-dort-bicakli-kollu/g05": {
+  "src": "/img/products/astar-dort-bicakli-kollu/g05",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoUAA0APu1iqk4ppaQiMAgBMB2JaQAAW+7mymSMsOegoAAA/vNxxroCzj5H8drgxAWXaMjiaQoC3rICMAcfGzh1rp7Uj4J1BWVzq6rrd7zdsGCf7qrwUHUB4sg8nyckdhEAKBlvwAA="
+ },
+ "products/astar-dort-bicakli-kollu/hero": {
+  "src": "/img/products/astar-dort-bicakli-kollu/hero",
+  "width": 1532,
+  "height": 866,
+  "widths": [
+   400,
+   640,
+   960,
+   1280,
+   1532
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/astar-dort-bicakli-motorlu/g01": {
+  "src": "/img/products/astar-dort-bicakli-motorlu/g01",
+  "width": 600,
+  "height": 896,
+  "widths": [
+   400,
+   600
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADwBACdASoUAB4APu1ur1IppiQiqAgBMB2JbAC+SYwmcLUmakBV/xxG0bXk4YwjwAAA/vHR0BRuWHfzb/GOMEz5G6aJObZoI2cHQLdSEayW+222+r81EgCuMcg6cSKOuMI9BemR3riNql8j3ahz1oCDXVgb+qAA0cQ8aIohutokzJ/onmXSkidBrC2NimpWs/anWltzaBWjWabbAM7mBxEdCR2+H28udaLq7HYJygEzPCDKs7PIi2wpUjQAAA=="
+ },
+ "products/astar-dort-bicakli-motorlu/g02": {
+  "src": "/img/products/astar-dort-bicakli-motorlu/g02",
+  "width": 600,
+  "height": 402,
+  "widths": [
+   400,
+   600
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JbAC7ABozmj1Wcw/5fGIAAP7zgfRD7XSZhg05847omDIf63nzg5ywbpk4m/X4FJF9iOxKooxC1LrdxyS7zpjmtGSMWRAVekE3jxFLfAJSKora30ESjDm/W1vwQn8omdpr0cn8HnKBQAAA"
+ },
+ "products/astar-dort-bicakli-motorlu/hero": {
+  "src": "/img/products/astar-dort-bicakli-motorlu/hero",
+  "width": 804,
+  "height": 1336,
+  "widths": [
+   400,
+   640,
+   804
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/astar-kumpasli/g01": {
+  "src": "/img/products/astar-kumpasli/g01",
+  "width": 450,
+  "height": 639,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACQBQCdASoUABwAPu1sq1EppaOiqAqpMB2JZQAFEB70hy/mfCuScez92Cs2zXUal56cqr30AAD+84CSpc0Mn25VzUJDhK/v/IBnNlGUk80z3AMukV6vnjj8lcMtlENMePFhyu/BqhqkXIsxHiaLOuMPsXD5ajGbrKfvQ/WAPL9jZXji3tRkF86E49ymn3o5o2WAA5E603XsxO35QUM7ts1i7htgppEq3kAy03nXv9AFjWlTdc99WnFD6MoQ0JznEAA="
+ },
+ "products/astar-kumpasli/g02": {
+  "src": "/img/products/astar-kumpasli/g02",
+  "width": 320,
+  "height": 450,
+  "widths": [
+   320
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBQCdASoUABwAPu1ur1IppiQiqAgBMB2JZQARR7zBXHZWmdeDJvqBrcubmE5O5oGZEUz8AP7zgHnxj2fFEF4tt0T1K+auFuDTrsUnqwoZsgA8DiO7Dp7nLyYgiQ2kAHeNIy3ijfSOa92aFwRVasWvBdH1GRHZWcN9duyJvd9oedG2asA3z04xImMpamMK2yH3C6PuO2mdilqPdcmbUg/MsdXrScjDJrzhrKevRn6HoXvtesf52iLkjgA="
+ },
+ "products/astar-kumpasli/hero": {
+  "src": "/img/products/astar-kumpasli/hero",
+  "width": 1024,
+  "height": 1486,
+  "widths": [
+   400,
+   640,
+   1024
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/astar-standart/g01": {
+  "src": "/img/products/astar-standart/g01",
+  "width": 800,
+  "height": 702,
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQBACdASoUABEAPu1eq02ppSQiMBgMATAdiWcAA+ORBwBJNxskU+QRML9WDbxEAAD+83H2F1+ojPuWb2EQ9M1ZKQsEMTkfRfpnTL0peVpPhBaZlOr7N8wm0srF4TtC0RNw4eOjkmQ/7RUksgwt7dm4KM49kejSw+vdLH9w8PaO0EvoRFDZgAAA"
+ },
+ "products/astar-standart/g02": {
+  "src": "/img/products/astar-standart/g02",
+  "width": 450,
+  "height": 301,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwAAXK8r/+ecF3LB8gAA/vI1V4QZYPz9Ysr4v/uaNlu4DeAJOVdlZp2CSKwqZHTMPyiqQKXnYj1savRKAQF926IiX13OrR5/N/mJ25IQ2VNdC9Oacq8sOe9DYBn0mWU9X3rqz/vcsMPPdYAAAA=="
+ },
+ "products/astar-standart/g03": {
+  "src": "/img/products/astar-standart/g03",
+  "width": 450,
+  "height": 301,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZwAAW9DU6tHmuOAAAP7zcfXmuvPCAv4taRsTVZzyQyLZ7i5YElCrNb0dwB6zPupHfv0zy1UHW9MU8lj6A/ED8pSCWM6q7cfEzDPdhwAAAA=="
+ },
+ "products/astar-standart/hero": {
+  "src": "/img/products/astar-standart/hero",
+  "width": 1244,
+  "height": 1063,
+  "widths": [
+   400,
+   640,
+   960,
+   1244
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/haddeler/g01": {
+  "src": "/img/products/haddeler/g01",
+  "width": 450,
+  "height": 299,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JagCdAYv0zu4NHwaS65NWLDgA+Mg51js4Rsti3HfO77C7bJ+GF9XtBKRnuyzDfzdB6tYjX9KxUpGMpgi1lhfrIylJO7hHyVHQ5UtAPC5ASunBiAdJsrrdx7kMKK6K9KtTn5V6/4LrTykPrPd//sl7Cs+UONShHok+gnEcpL+yNwAc9ONESdIaqOvFNAAA"
+ },
+ "products/haddeler/g02": {
+  "src": "/img/products/haddeler/g02",
+  "width": 450,
+  "height": 299,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOmUAS0odm279Cr8h5PQAD0BwIInGDjYKWX25zO49JEZw6zFZlxS7wE6FafRP6DBmjaI7yoqI6E8Q9/pqvGXiWPV98AW+4RE31XXlApnlBsqzXRH35IZtu7b15q7xXbucCXeUzegYcWeAEDPrgbDyQMTcjj6tAAAA=="
+ },
+ "products/haddeler/g03": {
+  "src": "/img/products/haddeler/g03",
+  "width": 450,
+  "height": 239,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoUAAoAPu1iqU2ppaOiMAgBMB2JQBOgMYiWtJMMyfSaw71QAP6yOcYodV44dAOsulsjL0VN8GY6/V6fihu1Mk9cg9S0qOLHmMwH0pc2OJntpV2NZG4Semgg630vdN3JGYmnUbWjTTPSilolAXg4czxsX0R2HCqTGmVcnPhohIAAAA=="
+ },
+ "products/haddeler/g04": {
+  "src": "/img/products/haddeler/g04",
+  "width": 450,
+  "height": 151,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAwCdASoUAAYAPu1iqk2ppaQiMAgBMB2JaQAAYb8j+oXFYPuAAP7g2fvWHBgYhUJL5pK/cyV//cu0D6VhxqEScLMJ4Dwhn8NfawAA"
+ },
+ "products/haddeler/hero": {
+  "src": "/img/products/haddeler/hero",
+  "width": 1557,
+  "height": 576,
+  "widths": [
+   400,
+   640,
+   960,
+   1280,
+   1557
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/kaynak-kesme/g01": {
+  "src": "/img/products/kaynak-kesme/g01",
+  "width": 400,
+  "height": 321,
+  "widths": [
+   400
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAwCdASoUABAAPu1iqU2ppaQiMAgBMB2JZwAAWqA6WnZNra8DAAD+6JQ2Qc5qqHVLWOT54o2YX0+r1uuTWOskZHiPRTYWyE8PWs7Gxb01Ayd5n230J/Zr15+pWWuQgAA="
+ },
+ "products/kaynak-kesme/g02": {
+  "src": "/img/products/kaynak-kesme/g02",
+  "width": 450,
+  "height": 279,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoUAAwAPu1iqU2ppaOiMAgBMB2JZwAAXyC+gJhG/Ho5jwAA/vOCpmJOkoh+qypzwVpH1t8gg6qsAsR2jwkabVqo2k3AmgG2hvY0VC1fAoxJ5wgI1kf7zl9tqK0TkfJJB/XAIDzo993CmggIAAA="
+ },
+ "products/kaynak-kesme/g03": {
+  "src": "/img/products/kaynak-kesme/g03",
+  "width": 450,
+  "height": 269,
+  "widths": [
+   400,
+   450
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoUAAwAPu1iqU2ppaQiMAgBMB2JZwAAXwPd17jlZSx5GgAA/vOCpmJOk8Fzk1qaRuii5WEcklRsuTvAUinNGcSI/BKtKU1cDo943gQ26IxpeMpKKUlwaWFbxEas884ild+GBzKmhboVw/CAAAA="
+ },
+ "products/kaynak-kesme/hero": {
+  "src": "/img/products/kaynak-kesme/hero",
+  "width": 1585,
+  "height": 949,
+  "widths": [
+   400,
+   640,
+   960,
+   1280,
+   1585
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/sarma-kollu/g01": {
+  "src": "/img/products/sarma-kollu/g01",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JaQAAQt2FBu0MdiAAAP7ze3y0pErBX+huJEYtO+f1xsTNs7wxn01xy5pV5H5rYUU+pzcWstpNatne3KoX1KtPwAAAAA=="
+ },
+ "products/sarma-kollu/g02": {
+  "src": "/img/products/sarma-kollu/g02",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JaQAD5CH21R5JVBiSl2wAAP7zgnEMik3qesZ/fE7orFc5U3lte8+U5T0KbTLhFHVrRCpjP9Uhd8jtni9+EQmyaM9mI9GJZt5ye/iQAYiOBTPV+4oXYou2Q5wUhEwL6iI5SDpgYAAAAA=="
+ },
+ "products/sarma-kollu/g03": {
+  "src": "/img/products/sarma-kollu/g03",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JaQAAUWVJJ+GEWDzTwagA/uDIHhNrb4DQTp+7jKMGjHdVSK1660hUgByp0TnPWvLKWx8qIblV3tYuQANijdaXRJ89dpj+iC23fNz9le9r91H4oMaa6QAA"
+ },
+ "products/sarma-kollu/g04": {
+  "src": "/img/products/sarma-kollu/g04",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JaQAAW4usctyJKxIbC8AAAP7yNGBsPDXlsi5Masx5ODz/UIDyX/rd6dcET7ncSqaq1nxuBb3sMhL6I+wMCVuFCkDaFwXKDBTWC2mKl4jz9nIYP36Qk/IWzsffHg2c7bv619vXruGa7u+BYAgAAA=="
+ },
+ "products/sarma-kollu/g05": {
+  "src": "/img/products/sarma-kollu/g05",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JaQAD5CHRAb6OlxZNhbe8AAD+mxNgDvLMWvWP3hp2Ewlw4lvyCPjZWLBj3ZiO5875xCGRPY0t1pVXh1MFkEXf5LZWgG2l/Q3I3Jtjw3+omrmTWRh5khqjw82fP/9EBwdP/nWpHpcu2HZCAAA="
+ },
+ "products/sarma-kollu/hero": {
+  "src": "/img/products/sarma-kollu/hero",
+  "width": 1122,
+  "height": 1020,
+  "widths": [
+   400,
+   640,
+   960,
+   1122
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/sarma-motorlu/g01": {
+  "src": "/img/products/sarma-motorlu/g01",
+  "width": 550,
+  "height": 368,
+  "widths": [
+   400,
+   550
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoUAA4APu1iqU2ppaOiMAgBMB2JbACw+iAAIjmcYBU2Bx/l0qAA/vOB9EPhGLZs3EIoBXigvGwxnR7uRkmj6MojU3wxUO68g8HVHTz4CeFP6YlRO2jAE61ZEO4qCZ+fNAf+xgbGESyL3vqWbibN3LGYDT6A7WhLXASFZbxFgAA="
+ },
+ "products/sarma-motorlu/g02": {
+  "src": "/img/products/sarma-motorlu/g02",
+  "width": 600,
+  "height": 402,
+  "widths": [
+   400,
+   600
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JaAAAXBMMDcbOf7Fe7AAA/vBKUpNFwUul6ZHH1p77mOs7OZgMhlzuI8SaBkKTXltLiw4GqXTwNqoCRi9e6raH6XLpNRtLGjpRpEEmseQ6RQ34FYVv0xkDfV/kqXW8JFsgAA=="
+ },
+ "products/sarma-motorlu/g03": {
+  "src": "/img/products/sarma-motorlu/g03",
+  "width": 600,
+  "height": 896,
+  "widths": [
+   400,
+   600
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBQCdASoUAB4APu1sq1EppaOiqAqpMB2JbADKIIjBhIbPSCXIwuU4HnNqaqKr7C2AAP7za/0UzWCqfV9xaB7cfzNfE9nmX1Phj+IjumyX33yS5lEk9v9vDUvReUzj08mHbMBZ3aOeHB3OYz6aSzviK07IPBRKUwuAWCRVTs0J58HENeTuPAsJ3TrYj9z6TsI67bI8LdKPpbstOaNqDuRhMeNuBVwM+UGAAA=="
+ },
+ "products/sarma-motorlu/hero": {
+  "src": "/img/products/sarma-motorlu/hero",
+  "width": 1313,
+  "height": 1010,
+  "widths": [
+   400,
+   640,
+   960,
+   1313
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/testere-kabinli/g01": {
+  "src": "/img/products/testere-kabinli/g01",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JaQAAQt2XKyp9QAD+84H72DN72eZpf7yqiizcbfNl3lPSP9jhRPbjO7agi7k+LJmHAAAA"
+ },
+ "products/testere-kabinli/g02": {
+  "src": "/img/products/testere-kabinli/g02",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwAATBHte4sCz0AA/vN7fzBsouoq49TU297ZtlDUeDRTSp5Ry3o4mA8dD8Hke+wL8dFx/y+IoAAA"
+ },
+ "products/testere-kabinli/g03": {
+  "src": "/img/products/testere-kabinli/g03",
+  "width": 1200,
+  "height": 800,
+  "widths": [
+   400,
+   640,
+   960,
+   1200
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwAAUgeYFL2Hz4AAzBq6zJaE/Jo0WRTJI0v3WleXhwspbZLjrLhB+yA5/HVT1Vtn7OkHEADk/5v2W79Ct2mxjl67NYkO8KAVqy4oepXgeAAA"
+ },
+ "products/testere-kabinli/g04": {
+  "src": "/img/products/testere-kabinli/g04",
+  "width": 800,
+  "height": 1200,
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoUAB4APt1ao02opSMiN/qoARAbiWcAAFKpBIs6OCv4C//LYoAA/vTZVVbsuTzLTUoEJPMytUnhOqOBOYiEwCngAQUhwln8Sedxbgbgj4RhG0QnR+9R4D9jI2kqkkYzy3aWbK5/NocAAA=="
+ },
+ "products/testere-kabinli/hero": {
+  "src": "/img/products/testere-kabinli/hero",
+  "width": 766,
+  "height": 1085,
+  "widths": [
+   400,
+   640,
+   766
+  ],
+  "alpha": true,
+  "blur": null
+ },
+ "products/testere-masaustu/g01": {
+  "src": "/img/products/testere-masaustu/g01",
+  "width": 600,
+  "height": 402,
+  "widths": [
+   400,
+   600
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoUAA0APu1iqU2ppaQiMAgBMB2JbADE2CL4jLZbcmVrI3reAAD+83sH+nXL/nvQTeZdlDWorlfKIzVR/tcShndWXX0Ptx/KxRXcIm2tFPreq4qH6IeDdeu9Om2LWEFND+ldeWXNmJhOFgAA"
+ },
+ "products/testere-masaustu/g02": {
+  "src": "/img/products/testere-masaustu/g02",
+  "width": 700,
+  "height": 469,
+  "widths": [
+   400,
+   640,
+   700
+  ],
+  "alpha": false,
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZADG9CFVTVXb6flQgAD+83PDK5BGM6H4UBVrZFGK7gvwutOG+3LrGI1BWwH4skZUoK2W1ie/1P6AqW+EkqVdzOB5JZ1r2T5JiMEI2eCQwAAA"
+ },
+ "products/testere-masaustu/hero": {
+  "src": "/img/products/testere-masaustu/hero",
+  "width": 1347,
+  "height": 942,
+  "widths": [
+   400,
+   640,
+   960,
+   1347
+  ],
+  "alpha": true,
+  "blur": null
+ }
+}

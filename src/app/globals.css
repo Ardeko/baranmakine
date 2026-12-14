@@ -1,0 +1,457 @@
+@import "tailwindcss";
+
+/* -------------------------------------------------------------------------- */
+/*  Tasarım belirteçleri                                                        */
+/* -------------------------------------------------------------------------- */
+@theme {
+  --color-ink: #0e0e0e;
+  --color-ink-2: #161616;
+  --color-ink-3: #20201f;
+  --color-graphite: #1c1c1a;
+  --color-navy: #1c1c1a;
+  --color-navy-deep: #080808;
+  --color-paper: #f6f5f2;
+  --color-mist: #e6e4df;
+  --color-smoke: #a4a4a2;
+  --color-steel: #5d5e5e;
+  --color-gold: #e5bd7a;
+  --color-gold-light: #efcf98;
+  --color-gold-deep: #896024;
+
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-sans);
+  --font-serif: "Instrument Serif", "Times New Roman", serif;
+
+  --ease-apple: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --text-hero: clamp(3rem, 1.6rem + 6.2vw, 8rem);
+  --text-display: clamp(2.5rem, 1.65rem + 3vw, 4.65rem);
+  --text-headline: clamp(2rem, 1.4rem + 2.6vw, 3.75rem);
+  --text-title: clamp(1.5rem, 1.2rem + 1.1vw, 2.25rem);
+  --text-lede: clamp(1.05rem, 0.95rem + 0.4vw, 1.25rem);
+
+  --animate-marquee: marquee var(--marquee-duration, 40s) linear infinite;
+  --animate-shine: shine 6s var(--ease-apple) infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+@keyframes shine {
+  0%,
+  60% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Temel                                                                       */
+/* -------------------------------------------------------------------------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-padding-top: 96px;
+    background: var(--color-ink);
+    color-scheme: dark light;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    background: var(--color-ink);
+    color: #f5f5f7;
+    overflow-x: clip;
+  }
+  button:not(:disabled) { cursor: pointer; }
+  ::selection {
+    background: color-mix(in oklab, var(--color-gold) 70%, transparent);
+    color: #0a0a0b;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  img,
+  video,
+  canvas {
+    display: block;
+    max-width: 100%;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Yardımcılar                                                                 */
+/* -------------------------------------------------------------------------- */
+@utility container-x {
+  width: 100%;
+  max-width: 1580px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 6vw, 6rem);
+}
+@utility container-wide {
+  width: 100%;
+  max-width: 1480px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3vw, 2rem);
+}
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+@utility tracking-display {
+  letter-spacing: -0.035em;
+}
+@utility tracking-hero {
+  letter-spacing: -0.045em;
+}
+
+/* Altın metin — kontrollü, sıcak bir metal gradyanı */
+@utility text-gold { color: var(--color-gold); }
+
+/* İnce ayırıcı çizgi (hairline) */
+@utility hairline {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, currentColor 20%, currentColor 80%, transparent);
+  opacity: 0.18;
+}
+
+/* Kenar soldurma maskesi (yatay kaydırmalar için) */
+@utility mask-fade-x {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Liquid Glass — malzeme                                                      */
+/*  .lg kökü + .lg-* katmanları. Kırılma (refraction) yalnızca Chromium'da,     */
+/*  diğer tarayıcılarda bulanıklık + parlaklık ile zarif bir geri dönüş.        */
+/* -------------------------------------------------------------------------- */
+.lg {
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--lg-radius, 9999px);
+  --lg-blur: 14px;
+  --lg-sat: 185%;
+}
+.lg > .lg-backdrop,
+.lg > .lg-tint,
+.lg > .lg-shine {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.lg > .lg-backdrop {
+  z-index: -3;
+  -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(var(--lg-sat));
+  backdrop-filter: blur(var(--lg-blur)) saturate(var(--lg-sat));
+}
+.lg.lg-refract > .lg-backdrop {
+  -webkit-backdrop-filter: var(--lg-filter) blur(calc(var(--lg-blur) * 0.4)) saturate(var(--lg-sat));
+  backdrop-filter: var(--lg-filter) blur(calc(var(--lg-blur) * 0.4)) saturate(var(--lg-sat));
+}
+.lg > .lg-tint {
+  z-index: -2;
+  background: var(--lg-tint, rgba(16, 16, 16, 0.84));
+  transition: background-color 0.5s var(--ease-apple);
+}
+.lg > .lg-shine {
+  z-index: -1;
+  box-shadow:
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, var(--lg-hi, 0.32)),
+    inset 0 -1px 0.5px 0 rgba(255, 255, 255, calc(var(--lg-hi, 0.32) * 0.35)),
+    inset 0 0 0 0.5px rgba(255, 255, 255, calc(var(--lg-hi, 0.32) * 0.5)),
+    0 10px 30px -10px rgba(0, 0, 0, var(--lg-drop, 0.45));
+}
+/* İnce degrade kenar — ışığın camın köşesinde kırılması */
+.lg > .lg-shine::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, calc(var(--lg-hi, 0.32) * 1.4)) 0%,
+    rgba(255, 255, 255, 0.02) 38%,
+    rgba(255, 255, 255, 0.02) 62%,
+    rgba(255, 255, 255, calc(var(--lg-hi, 0.32) * 0.9)) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+}
+.lg[data-tone="light"] {
+  --lg-tint: rgba(255, 255, 255, 0.55);
+  --lg-hi: 0.85;
+  --lg-drop: 0.12;
+}
+.lg[data-tone="clear"] {
+  --lg-tint: rgba(255, 255, 255, 0.06);
+  --lg-hi: 0.45;
+  --lg-drop: 0.25;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .lg > .lg-backdrop {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .lg > .lg-tint {
+    background: rgba(16, 16, 16, 0.96);
+  }
+  .lg[data-tone="light"] > .lg-tint {
+    background: rgba(255, 255, 255, 0.97);
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Ürün render'ı zemin gölgesi                                                 */
+/* -------------------------------------------------------------------------- */
+.floor-shadow {
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  bottom: 4%;
+  height: 9%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(0, 0, 0, 0.32), transparent);
+  filter: blur(10px);
+  pointer-events: none;
+}
+.floor-shadow[data-tone="dark"] {
+  background: radial-gradient(closest-side, rgba(0, 0, 0, 0.75), transparent);
+}
+
+/*  Altbilgi logotipi — altın spot ışığı                                        */
+/* -------------------------------------------------------------------------- */
+@property --spot-r {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+@property --mx {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 50%;
+}
+@property --my {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 50%;
+}
+.footer-wordmark {
+  --spot-r: 0px;
+  transition: --spot-r 0.7s var(--ease-out-expo);
+}
+.footer-wordmark[data-lit="1"] {
+  --spot-r: clamp(140px, 22vw, 320px);
+}
+.footer-wordmark-spot {
+  -webkit-mask-image: radial-gradient(var(--spot-r) circle at var(--mx) var(--my), #000 0%, rgba(0, 0, 0, 0.5) 40%, transparent 72%);
+  mask-image: radial-gradient(var(--spot-r) circle at var(--mx) var(--my), #000 0%, rgba(0, 0, 0, 0.5) 40%, transparent 72%);
+}
+@keyframes spot-drift {
+  0% {
+    --mx: 8%;
+    --my: 35%;
+  }
+  50% {
+    --mx: 55%;
+    --my: 70%;
+  }
+  100% {
+    --mx: 94%;
+    --my: 40%;
+  }
+}
+@media (hover: none) {
+  .footer-wordmark {
+    --spot-r: 38vw;
+    animation: spot-drift 9s ease-in-out infinite alternate;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer-wordmark {
+    animation: none;
+  }
+}
+
+/* Fırçalanmış metal dokusu (dekoratif) */
+.brushed {
+  background-image:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, #242424, #131313);
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Belirme efektleri (bkz. components/ui/reveal.tsx) — saf CSS                 */
+/* -------------------------------------------------------------------------- */
+html.js [data-reveal=""] {
+  opacity: 0;
+  transform: translate3d(0, var(--ry, 28px), 0);
+  filter: blur(var(--rb, 10px));
+  transition:
+    opacity var(--rdur, 1.1s) var(--ease-out-expo) var(--rd, 0s),
+    transform var(--rdur, 1.1s) var(--ease-out-expo) var(--rd, 0s),
+    filter var(--rdur, 1.1s) var(--ease-out-expo) var(--rd, 0s);
+}
+html.js [data-reveal=""].is-in {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+[data-reveal="load"] {
+  animation: rv-in var(--rdur, 1.1s) var(--ease-out-expo) var(--rd, 0s) both;
+}
+@keyframes rv-in {
+  from {
+    opacity: 0.01;
+    transform: translate3d(0, var(--ry, 28px), 0);
+    filter: blur(var(--rb, 10px));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.wr-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+  vertical-align: bottom;
+}
+.wr-word {
+  display: inline-block;
+}
+html.js [data-reveal-words=""] .wr-word {
+  opacity: 0;
+  transform: translate3d(0, 110%, 0) rotate(2deg);
+  transition:
+    transform 1.15s var(--ease-out-expo),
+    opacity 1.15s var(--ease-out-expo);
+  transition-delay: calc(var(--wd, 0s) + var(--i, 0) * var(--ws, 0.06s));
+}
+html.js [data-reveal-words=""].is-in .wr-word {
+  opacity: 1;
+  transform: none;
+}
+[data-reveal-words="load"] .wr-word {
+  animation: wr-in 1.15s var(--ease-out-expo) both;
+  animation-delay: calc(var(--wd, 0s) + var(--i, 0) * var(--ws, 0.06s));
+}
+@keyframes wr-in {
+  from {
+    opacity: 0.01;
+    transform: translate3d(0, 110%, 0) rotate(2deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Hareket azaltma */
+@media (prefers-reduced-motion: reduce) {
+  html.js [data-reveal=""],
+  [data-reveal="load"] {
+    transform: none !important;
+    filter: none !important;
+  }
+  html.js [data-reveal-words=""] .wr-word,
+  [data-reveal-words="load"] .wr-word {
+    transform: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0s !important;
+    transition-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html:has(dialog[open]) { overflow: hidden; }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .42em;
+  font-size: 24px;
+  line-height: 1;
+  color: white;
+}
+.brand img { width: 1.84em; height: 2.08em; }
+.brand b { display: block; font-weight: 770; letter-spacing: .055em; }
+.brand > span > span { display: block; margin-top: .38em; font-weight: 540; font-size: .5em; letter-spacing: .56em; }
+.gold-button {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  height: 46px;
+  padding-inline: 21px;
+  color: #17140d;
+  background: linear-gradient(105deg, #ebc889, #dfb369);
+  font-size: 14px;
+  font-weight: 620;
+  letter-spacing: -.015em;
+  border-radius: 8px;
+  transition: filter .26s, transform .26s;
+}
+.gold-button:hover { filter: brightness(1.09); transform: translateY(-2px); }
+.gold-button svg { width: 1.42em; height: 1.42em; stroke-width: 1.85; transition: transform .32s; }
+.gold-button:hover svg { transform: translate(2px,-1px); }
+@media (max-width: 640px) {
+  .brand { font-size: 19px; }
+}
