@@ -1,0 +1,11 @@
+// Cloudflare önizlemesi: out/ klasöründeki statik site Workers statik varlıkları olarak sunulur.
+// "name", Cloudflare panelindeki Worker adıyla aynı olmalıdır.
+{
+  "name": "baranmakine",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
