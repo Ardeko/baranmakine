@@ -52,15 +52,16 @@ Makine kaydı eklerken kalıcı kimlik, her iki dilde adres, teknik bilgiler ve 
 
 Ürünlerin ana görselleri eski fotoğraflardan yapay zekâ desteğiyle yeniden işlenmiştir. Atölye galerileri orijinal fotoğrafları içerir. Yakın planlar ve [ana sayfadaki sarım görseli](docs/hero.md) temsilidir. Ürün teknik verileri, özellikle şarnel haddelerinin açıklaması, İngilizce teknik terimler ve KVKK metni şirketin son incelemesine tabidir.
 
-## Önizleme (Cloudflare)
+## Önizleme (Cloudflare Pages)
 
-Müşteri onayı için site Cloudflare Workers üzerinde statik olarak yayınlanır. Bu sürüm arama motorlarına kapalıdır. Yayın ayarı `wrangler.jsonc` dosyasındadır. Oradaki `name` alanı paneldeki Worker adıyla aynı olmalıdır.
+Müşteri onayı için site Cloudflare Pages üzerinde yayınlanır. Bu sürüm arama motorlarına kapalıdır.
 
 | Ayar | Değer |
 | --- | --- |
+| Framework preset | None |
 | Build command | `NEXT_PUBLIC_SITE_PREVIEW=1 npm run build` |
-| Deploy command | `npx wrangler deploy` |
-| Path | `/` |
+| Build output directory | `out` |
+| Root directory | boş |
 
 `NEXT_PUBLIC_SITE_PREVIEW=1` ile yapılan derlemede tüm sayfalar `noindex` olur, `robots.txt` her şeyi engeller ve `_headers` dosyası `X-Robots-Tag` başlığını ekler. PHP form işleyicisi ve `.htaccess` çıktıdan çıkarılır. Form bu yüzden önizlemede e-posta ve WhatsApp seçeneklerini gösterir. Node sürümü `.node-version` dosyasından okunur. Canlı sunucu için yapılan derlemede bu değişkeni ayarlamayın.
 
